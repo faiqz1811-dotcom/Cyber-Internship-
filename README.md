@@ -1,8 +1,8 @@
-#**CYBER SECURITY INTERNSHIP**
+# **CYBER SECURITY INTERNSHIP**
 
-##**Day 1** - **Introduction to Cyber Security**
+## **Day 1** - **Introduction to Cyber Security**
 
-Topics covered:
+### Topics covered:
 - Introduction to Cyber Security
 - CIA Triad
 - Types of Hackers
@@ -10,7 +10,7 @@ Topics covered:
 - Penetration Testing vs Vulnerability Assessment
 - Cybersecurity Career Fields
 
-## Practical Work
+### Practical Work
 Completed TryHackMe learning rooms:
 - Pentesting Fundamentals
 - Offensive Security Intro
