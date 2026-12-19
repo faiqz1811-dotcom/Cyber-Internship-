@@ -108,3 +108,66 @@ I used TryHackMe to improve my practical understanding of networking concepts.
 ### 9. Conclusion
 
 Networking is an important part of cybersecurity. Understanding IP addresses, MAC addresses, ports, TCP, UDP, and the OSI model helps security professionals understand how devices communicate and how networks can be protected.
+
+
+## Day 3 - Kali Linux Installation and Virtual Lab Setup
+
+### 1. Introduction
+
+A virtual lab is an environment where we can practice cybersecurity and ethical hacking safely without affecting our main operating system.
+
+In this task, I installed VirtualBox and set up Kali Linux as a virtual machine.
+
+### 2. VirtualBox Installation
+
+VirtualBox is virtualization software that allows users to run another operating system inside their computer.
+
+I installed VirtualBox to create and manage my Kali Linux virtual machine.
+
+**Download Link:** https://www.virtualbox.org/wiki/Downloads
+
+### 3. Kali Linux Installation
+
+Kali Linux is a Linux-based operating system designed for cybersecurity, penetration testing, and security research.
+
+I downloaded the pre-built Kali Linux VirtualBox image and imported it into VirtualBox.
+
+**Download Link:** https://www.kali.org/get-kali/#kali-virtual-machines
+
+### 4. Starting Kali Linux
+
+After importing the virtual machine, I started Kali Linux and logged in successfully.
+
+The Kali desktop provides access to various tools and applications used for cybersecurity learning.
+
+### 5. Basic Linux Commands
+
+I opened the terminal in Kali Linux and practiced the following commands.
+
+**Command 1: `whoami`**
+
+This command displays the username of the currently logged-in user.
+
+**Command 2: `ip a`**
+
+This command displays network interfaces and their IP addresses.
+
+**Command 3: `sudo apt update`**
+
+This command updates the package information from configured software repositories.
+
+### 6. TryHackMe - Linux Fundamentals Part 1
+
+I used TryHackMe to improve my understanding of Linux basics and command-line operations.
+
+**Room:** Linux Fundamentals Part 1
+
+**Link:** https://tryhackme.com/room/linuxfundamentalspart1
+
+### 7. Errors Faced During Installation
+
+No major errors were faced during the installation process.
+
+### 8. Conclusion
+
+In this task, I learned how to set up a virtual lab using VirtualBox and Kali Linux. I also practiced basic Linux commands and explored the terminal environment. This setup will help me practice cybersecurity concepts in a controlled virtual environment.
