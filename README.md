@@ -171,3 +171,120 @@ No major errors were faced during the installation process.
 ### 8. Conclusion
 
 In this task, I learned how to set up a virtual lab using VirtualBox and Kali Linux. I also practiced basic Linux commands and explored the terminal environment. This setup will help me practice cybersecurity concepts in a controlled virtual environment.
+
+
+## Day 4 - Linux Fundamentals and Command Practice
+
+### 1. Introduction
+
+Linux is an open-source operating system widely used in servers, networking, and cybersecurity. Kali Linux provides a command-line terminal where users can manage files, directories, permissions, and software packages.
+
+### 2. Linux File System
+
+Linux uses a hierarchical file system. Some important directories are:
+
+| Directory | Purpose |
+|---|---|
+| `/` | Root directory and starting point of the file system |
+| `/home` | Stores users' personal files and folders |
+| `/etc` | Contains system configuration files |
+| `/var` | Stores variable data such as logs and cache files |
+
+### 3. Basic Linux Commands
+
+The following commands are commonly used to manage files, directories, and the Linux system.
+
+| Command | Purpose |
+|---|---|
+| `pwd` | Shows the current directory |
+| `ls` | Lists files and directories |
+| `ls -la` | Shows all files including hidden files |
+| `cd` | Changes the current directory |
+| `cd ..` | Moves to the parent directory |
+| `mkdir` | Creates a new directory |
+| `touch` | Creates an empty file |
+| `cat` | Displays file contents |
+| `cp` | Copies files or directories |
+| `mv` | Moves or renames files |
+| `rm` | Removes files |
+| `rmdir` | Removes an empty directory |
+| `clear` | Clears the terminal screen |
+| `whoami` | Displays the current username |
+| `id` | Displays user and group information |
+| `uname -a` | Shows system information |
+| `ip a` | Displays network interfaces and IP addresses |
+| `chmod` | Changes file permissions |
+| `chown` | Changes file ownership |
+| `sudo` | Runs a command with elevated privileges |
+
+### 4. File and Directory Practice
+
+I practiced creating a directory, creating a file, writing text, and reading its contents.
+
+**Commands used:**
+
+```bash
+mkdir practice
+cd practice
+touch notes.txt
+echo "Linux command practice" > notes.txt
+cat notes.txt
+```
+
+**Purpose:**
+
+- `mkdir` creates a folder.
+- `cd` enters the folder.
+- `touch` creates a file.
+- `echo` writes text into the file.
+- `cat` displays the file contents.
+
+### 5. Linux File Permissions
+
+Linux uses file permissions to control who can read, write, or execute a file.
+
+The `chmod` command changes file permissions.
+
+**Example:**
+
+```bash
+chmod 755 notes.txt
+ls -l notes.txt
+```
+
+**Meaning of 755:**
+
+- Owner: Read, Write, Execute
+- Group: Read, Execute
+- Others: Read, Execute
+
+The `chown` command changes file ownership. The `sudo` command allows authorized users to run administrative commands.
+
+### 6. Package Management
+
+APT (Advanced Package Tool) is used to manage software packages in Kali Linux.
+
+**Commands:**
+
+```bash
+sudo apt update
+sudo apt install nmap
+```
+
+- `sudo apt update` refreshes package information.
+- `sudo apt install nmap` installs the Nmap package.
+
+Nmap is a network scanning tool used for authorized network discovery and security testing.
+
+### 7. TryHackMe - Linux Fundamentals Part 1
+
+I used TryHackMe to improve my understanding of Linux commands and the Linux environment.
+
+**Room:** Linux Fundamentals Part 1
+
+**Link:** https://tryhackme.com/room/linuxfundamentalspart1
+
+### 8. Conclusion
+
+In this task, I learned basic Linux commands, file system structure, file management, permissions, and package installation. These skills are important for working with Linux systems and building a foundation in cybersecurity.
+
