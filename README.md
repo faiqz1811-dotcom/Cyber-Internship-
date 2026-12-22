@@ -421,3 +421,60 @@ A `/24` network has 256 total IP addresses and 254 usable host addresses.
 ### 7. Conclusion
 
 In this task, I learned how to check network connectivity, trace network routes, perform DNS lookups, and view network connections. I also learned basic subnetting and CIDR notation. These concepts are important foundations for network security and penetration testing.
+
+
+## Day 6 - Metasploitable 2 Setup and Virtual Lab Configuration
+
+### 1. Introduction
+
+A virtual lab is an isolated environment used to practice cybersecurity and ethical hacking safely.
+
+In this task, I set up Kali Linux and Metasploitable 2 as virtual machines using VirtualBox.
+
+### 2. Metasploitable 2
+
+Metasploitable 2 is an intentionally vulnerable Linux virtual machine designed for cybersecurity training and security testing.
+
+It provides a safe target for learning network security concepts in an isolated lab.
+
+### 3. VirtualBox Network Configuration
+
+Both Kali Linux and Metasploitable 2 need to be connected to the same virtual network.
+
+I configured their network settings using VirtualBox so they could communicate with each other.
+
+**Network Type:** Host-Only / NAT Network
+
+### 4. Starting Both Virtual Machines
+
+I started Kali Linux and Metasploitable 2 in VirtualBox.
+
+Both virtual machines were connected to the same virtual network for communication.
+
+### 5. Checking Target IP Address
+
+The target machine's IP address can be checked from its terminal using:
+
+```bash
+ifconfig
+```
+
+The IP address is required to identify the target machine within the virtual lab.
+
+### 6. Testing Network Connectivity
+
+I used the ping command from Kali Linux to check connectivity with the target machine.
+
+**Command:**
+
+```bash
+ping -c 4 TARGET_IP
+```
+
+Replace `TARGET_IP` with the actual IP address of Metasploitable 2.
+
+A successful ping response confirms that both virtual machines can communicate over the virtual network.
+
+### 7. Conclusion
+
+In this task, I learned how to create a virtual cybersecurity lab using Kali Linux and Metasploitable 2. I also configured virtual network settings and tested connectivity between both machines using the ping command.
