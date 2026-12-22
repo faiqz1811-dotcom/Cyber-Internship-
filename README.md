@@ -288,3 +288,136 @@ I used TryHackMe to improve my understanding of Linux commands and the Linux env
 
 In this task, I learned basic Linux commands, file system structure, file management, permissions, and package installation. These skills are important for working with Linux systems and building a foundation in cybersecurity.
 
+
+
+## Day 5 - Practical Networking and Subnetting
+
+### 1. Introduction
+
+Practical networking helps us understand how devices communicate over a network. Tools like ping, traceroute, netstat, nslookup, and dig are useful for network troubleshooting and cybersecurity.
+
+### 2. Ping Command
+
+The `ping` command checks whether a remote device or website is reachable and measures response time.
+
+**Command:**
+
+```bash
+ping -c 4 google.com
+```
+
+**Purpose:**
+
+- Checks network connectivity.
+- Shows response time.
+- Displays packet loss information.
+
+### 3. Traceroute Command
+
+The `traceroute` command shows the network path taken by packets to reach a destination.
+
+**Command:**
+
+```bash
+traceroute google.com
+```
+
+**Purpose:**
+
+- Shows network hops between your computer and the destination.
+- Helps identify possible network delays or routing issues.
+
+### 4. DNS Lookup - nslookup and dig
+
+DNS (Domain Name System) converts domain names into IP addresses.
+
+**Using nslookup:**
+
+```bash
+nslookup google.com
+```
+
+**Using dig:**
+
+```bash
+dig google.com
+```
+
+**Purpose:**
+
+- Finds the IP address associated with a domain.
+- Helps understand DNS resolution.
+
+### 5. Netstat Command
+
+The `netstat` command displays network connections and network statistics.
+
+**Command:**
+
+```bash
+netstat -tun
+```
+
+**Purpose:**
+
+- Displays TCP and UDP connections.
+- Shows local and remote addresses.
+- Helps monitor network activity.
+
+To display listening ports, use:
+
+```bash
+netstat -tuln
+```
+
+### 6. Basic Subnetting
+
+Subnetting is the process of dividing a large network into smaller networks.
+
+An IPv4 address contains 32 bits. These bits are divided into network bits and host bits.
+
+**CIDR Notation:**
+
+CIDR (Classless Inter-Domain Routing) represents the network portion of an IP address using slash notation.
+
+**Example: `/24`**
+
+- Network bits: 24
+- Host bits: 8
+- Total IP addresses: 256
+- Usable host addresses: 254
+
+#### Solved Example: How many usable hosts are in a /24 network?
+
+**Given:**
+
+Network: `192.168.1.0/24`
+
+**Step 1: Find host bits**
+
+32 - 24 = 8 host bits
+
+**Step 2: Calculate total addresses**
+
+2⁸ = 256
+
+**Step 3: Calculate usable hosts**
+
+256 - 2 = 254
+
+We subtract 2 because one address is reserved for the network address and one for the broadcast address.
+
+**Final Answer:**
+
+A `/24` network has 256 total IP addresses and 254 usable host addresses.
+
+| Address Type | IP Address |
+|---|---|
+| Network Address | 192.168.1.0 |
+| First Usable IP | 192.168.1.1 |
+| Last Usable IP | 192.168.1.254 |
+| Broadcast Address | 192.168.1.255 |
+
+### 7. Conclusion
+
+In this task, I learned how to check network connectivity, trace network routes, perform DNS lookups, and view network connections. I also learned basic subnetting and CIDR notation. These concepts are important foundations for network security and penetration testing.
