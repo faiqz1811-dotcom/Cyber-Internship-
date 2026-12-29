@@ -478,3 +478,140 @@ A successful ping response confirms that both virtual machines can communicate o
 ### 7. Conclusion
 
 In this task, I learned how to create a virtual cybersecurity lab using Kali Linux and Metasploitable 2. I also configured virtual network settings and tested connectivity between both machines using the ping command.
+
+
+## Day 7 - Reconnaissance and OSINT
+
+### 1. Introduction
+
+Reconnaissance is the first phase of ethical hacking. It involves collecting publicly available information about a target before security testing.
+
+OSINT (Open Source Intelligence) means collecting information from publicly available sources.
+
+For this task, I studied passive reconnaissance techniques and OSINT tools.
+
+### 2. WHOIS Lookup
+
+WHOIS is a service used to find publicly available domain registration information.
+
+**Command:**
+
+```bash
+whois example.com
+```
+
+**Purpose:**
+
+- Checks domain registration information.
+- Shows registrar details.
+- May show registration and expiry dates.
+- May show registrant information if it is publicly available.
+
+**WHOIS Findings:**
+
+- Domain: `example.com`
+- Registrar: Not recorded
+- Registration Date: Not recorded
+- Expiry Date: Not recorded
+- Registrant Information: Public or Privacy Protected
+
+### 3. Google Dorking
+
+Google Dorking uses advanced search operators to find specific publicly indexed information.
+
+I studied the following three search operators using a test domain.
+
+**Dork 1 - Site Search**
+
+```text
+site:example.com
+```
+
+Purpose: Finds pages indexed by Google from a specific domain.
+
+**Dork 2 - File Type Search**
+
+```text
+site:example.com filetype:pdf
+```
+
+Purpose: Finds PDF files indexed from a specific domain.
+
+**Dork 3 - URL Search**
+
+```text
+site:example.com inurl:login
+```
+
+Purpose: Searches for indexed pages containing the word login in their URL.
+
+### 4. theHarvester
+
+theHarvester is an OSINT tool used to collect publicly available information such as email addresses, subdomains, and hostnames.
+
+**Command:**
+
+```bash
+theHarvester -d example.com -b crtsh
+```
+
+**Purpose:**
+
+- Collects publicly available domain information.
+- Helps identify subdomains.
+- May discover publicly listed email addresses.
+- Uses selected public information sources.
+
+**Findings:**
+
+- Domain: `example.com`
+- Emails Found: Not recorded
+- Subdomains Found: Not recorded
+- Other Information: Not recorded
+
+**Note:** Results depend on the domain and the selected data source.
+
+### 5. Recon Notes
+
+I organized the collected information in a reconnaissance notes file.
+
+**Command:**
+
+```bash
+nano recon-notes.txt
+```
+
+I recorded the following information:
+
+- Domain information from WHOIS
+- Google Dorking queries
+- theHarvester results
+- Discovered public subdomains
+- Publicly available email information
+
+### 6. OSINT Tools and Resources
+
+I explored the following publicly available OSINT resources:
+
+| Tool | Purpose |
+|---|---|
+| Shodan | Searches publicly exposed internet-connected devices |
+| crt.sh | Searches certificate transparency records |
+| DNSDumpster | Provides DNS and subdomain information |
+| OSINT Framework | Directory of OSINT tools |
+| Hunter.io | Public business email discovery |
+| Wayback Machine | Views archived website versions |
+
+### 7. Practical Learning - TryHackMe
+
+I used TryHackMe to improve my understanding of reconnaissance and OSINT techniques.
+
+**Rooms Studied:**
+
+- OhSINT
+- Google Dorking
+- Shodan.io
+
+### 8. Conclusion
+
+In this task, I learned the basics of reconnaissance and OSINT. I practiced WHOIS lookups, Google search operators, and theHarvester. I also explored different public OSINT resources and learned how to organize reconnaissance findings.
