@@ -615,3 +615,123 @@ I used TryHackMe to improve my understanding of reconnaissance and OSINT techniq
 ### 8. Conclusion
 
 In this task, I learned the basics of reconnaissance and OSINT. I practiced WHOIS lookups, Google search operators, and theHarvester. I also explored different public OSINT resources and learned how to organize reconnaissance findings.
+
+
+## Day 8 - Nmap Active Scanning
+
+### 1. Introduction
+
+Nmap (Network Mapper) is a network scanning tool used to discover active hosts, identify open ports, and detect services running on a target system.
+
+In this task, I studied Nmap scanning techniques using my Metasploitable 2 virtual machine in an isolated lab environment.
+
+### 2. Lab Environment
+
+| Component | Details |
+|---|---|
+| Attacker Machine | Kali Linux |
+| Target Machine | Metasploitable 2 |
+| Tool Used | Nmap |
+| Network | Isolated Virtual Lab |
+| Purpose | Host Discovery and Port Scanning |
+
+### 3. Host Discovery
+
+First, I studied how Nmap discovers active devices on a lab network.
+
+**Command:**
+
+```bash
+nmap -sn <network>/24
+```
+
+**Purpose:**
+
+- Checks which hosts are active on the network.
+- Helps identify the target machine's IP address.
+- Uses host discovery without performing a normal port scan.
+
+**Observation:**
+
+Host discovery helps identify active devices within the authorized lab network.
+
+### 4. Port Scanning and Service Detection
+
+After identifying the target IP, I studied how Nmap detects open ports and running services.
+
+**Command:**
+
+```bash
+nmap -sV <target-ip>
+```
+
+**Purpose:**
+
+- Identifies open TCP ports.
+- Detects services running on open ports.
+- Attempts to identify service versions.
+
+**Observation:**
+
+The scan provides information about accessible ports and the services associated with them.
+
+### 5. Aggressive Scan Analysis
+
+I studied the following command to understand Nmap's aggressive scan output.
+
+**Command:**
+
+```bash
+nmap -A <target-ip>
+```
+
+The `-A` option enables several detection features:
+
+- OS detection
+- Service and version detection
+- Default script scanning
+- Traceroute
+
+**Observation:**
+
+Aggressive scanning provides additional information about the target system, including operating system details and detected services.
+
+### 6. Open Ports and Services
+
+Nmap scan results can be organized in the following table.
+
+| Port | State | Service | Version |
+|---|---|---|---|
+| Actual scan result | Open | Detected service | Detected version |
+| Actual scan result | Open | Detected service | Detected version |
+| Actual scan result | Open | Detected service | Detected version |
+
+**Note:** Actual port numbers and service versions should be recorded from the scan output. Avoid guessing results.
+
+### 7. TryHackMe Practice
+
+I studied the assigned TryHackMe material to improve my understanding of network scanning and Nmap.
+
+**Learning Outcomes:**
+
+- Learned the purpose of network scanning.
+- Understood how Nmap identifies ports and services.
+- Practiced interpreting scan results.
+
+### 8. Findings and Analysis
+
+During this practical task, I learned how to:
+
+- Discover active hosts on a network.
+- Identify open ports on a target machine.
+- Detect running services and their versions.
+- Understand the additional information provided by aggressive scanning.
+- Organize scan results into a clear table.
+
+Open ports indicate services that are accepting connections. Their security should be reviewed to identify possible risks.
+
+### 9. Conclusion
+
+This task improved my practical understanding of Nmap and active network scanning. I learned how to discover hosts, identify open ports, and detect service information on my Metasploitable 2 lab machine.
+
+All scanning activities were performed within my isolated virtual lab for educational purposes.
